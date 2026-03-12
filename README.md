@@ -1,6 +1,4 @@
-# SniperThink – Full Stack Developer Assignment
-
-> **Full Stack Developer Hiring Task** — Interactive Strategy Flow (Frontend) + Distributed File Processing System (Backend)
+# SniperThink – (Full Stack)
 
 ---
 
